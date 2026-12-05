@@ -20,14 +20,13 @@ A more detailed event description and responsibilities are in [`overview/event.m
 
 - `Cryptography/` – Classical and modern cryptography challenges (some with reversing or web components)
 - `Quantum-Cryptography/` – Quantum / quantum‑inspired cryptography
-- `Miscellaneous/` – Cryptography and stego‑focused  hybrid challenges
+- `Miscellaneous(hybrid)/` – Cryptography and stego‑focused  hybrid challenges
 
 Each challenge folder will contain:
 
 - `description.md` – Player‑facing challenge description and files
 - `writeup.md` – Intended solution and reasoning
 - `files/` – Handouts given to participants
-- `src/` – Source code for generators, servers, or internal logic
 
 Flags in this repository are redacted or slightly altered so that the challenges are not directly reusable in future events.
 
